@@ -4,6 +4,10 @@ A citizen-first prototype that rebuilds the four most common tasks on India's
 income-tax portal as one short mobile screen each. Built for the
 **Build What Moves India** hackathon (Varun Mayya × OpenAI).
 
+## Demo
+
+![Hisaab walkthrough: landing, hub, refund re-issue, pay tax, my dates, fix PAN](docs/demo.gif)
+
 **This is a demo. It is not a government website. Every number is made up and
 nothing here calls a real system.**
 
